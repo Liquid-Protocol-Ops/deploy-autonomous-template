@@ -19,15 +19,15 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^4.1.9"
   },
   "dependencies": {
-    "grammy": "^1.48.0",
-    "viem": "^2.53.1"
+    "grammy": "^1.48.1",
+    "viem": "^2.58.15"
   },
   "overrides": {
     "ws": ">=8.20.1"
